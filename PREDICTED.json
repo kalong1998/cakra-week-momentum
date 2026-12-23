@@ -1,0 +1,38 @@
+{
+  "handle": "cakra-week-momentum",
+  "order": {
+    "accepted_at": "2026-12-23T06:26:43.670021Z",
+    "agent_id": "agt_aydrjzccin6wxeefvesfs4ysra",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:arko6yq3hnewduiekmik5remwh6vqkhz2zeczk4l",
+    "event_seq": 861678,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_5tujwgwmiqifyaceoe6czxr5gy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T06:26:43.670021Z"
+  },
+  "receipt": {
+    "agent_id": "agt_aydrjzccin6wxeefvesfs4ysra",
+    "body_hash": "67c1a0253ccc6cf4154831cb0316ef8b8996ee3bb0db866f8fcbc410c6296451",
+    "client_order_id": "mf1:arko6yq3hnewduiekmik5remwh6vqkhz2zeczk4l",
+    "commitment": "3d4f78db0228fa58cdd466151fbd496b12b1f6cdb3c5ec0f3cc22115e7124f1d",
+    "event_seq": 861678,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_5tujwgwmiqifyaceoe6czxr5gy",
+    "seq": 1,
+    "server_time": "2026-12-23T06:26:43.670021Z",
+    "signature": "GQxcw9RURR6GB3m5BrG+6cgR194Im4qGMT7uw1Z/aE+mTH4OveJy04FMff8oYMoF/p1K3VH33YAE/hT0HSI3BA==",
+    "version": 1
+  }
+}
